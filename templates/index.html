@@ -1,0 +1,37 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JARVIS AI Assistant</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>J.A.R.V.I.S</h1>
+        <p class="subtitle">PERSONAL AI ASSISTANT</p>
+
+        <div class="core">
+            <div class="core-inner">J</div>
+        </div>
+
+        <div class="chat-box" id="chatBox">
+            <p>JARVIS: Hello! How can I help you?</p>
+        </div>
+
+        <div class="controls">
+            <select id="language">
+                <option value="en-IN">English</option>
+                <option value="te-IN">Telugu</option>
+            </select>
+
+            <input type="text" id="message" placeholder="Ask JARVIS anything...">
+            <button onclick="sendMessage()">Send</button>
+            <button onclick="startListening()">🎙️</button>
+        </div>
+    </div>
+
+    <script src="/static/app.js"></script>
+</body>
+</html>
